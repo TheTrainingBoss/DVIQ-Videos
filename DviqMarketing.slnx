@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DviqMarketing.Core/DviqMarketing.Core.csproj" />
+    <Project Path="src/DviqMarketing.Seeder/DviqMarketing.Seeder.csproj" />
+    <Project Path="src/DviqMarketing.VideoAgent/DviqMarketing.VideoAgent.csproj" />
+  </Folder>
+</Solution>

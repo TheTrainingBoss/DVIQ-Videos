@@ -1,0 +1,12 @@
+<Project>
+  <!-- Shared settings for every project in the solution. -->
+  <PropertyGroup>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- One user-secrets store shared by the Seeder and the VideoAgent. -->
+    <UserSecretsId>dviq-marketing-videos</UserSecretsId>
+    <!-- OPENAI001: Entra ID auth on the OpenAI v1 endpoint is marked "evaluation"; MEAI001: experimental M.E.AI APIs. -->
+    <NoWarn>$(NoWarn);OPENAI001;MEAI001</NoWarn>
+  </PropertyGroup>
+</Project>
